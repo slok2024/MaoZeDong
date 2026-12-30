@@ -1,5 +1,6 @@
-<img width="1901" height="933" alt="image" src="https://github.com/user-attachments/assets/c1f06d8e-b238-4c58-8e6b-8c595c45453a" />
+<img width="632" height="1009" alt="image" src="https://github.com/user-attachments/assets/2d5775ed-c20d-461f-b66d-a0619ab1a3e3" />
 
+<img width="1901" height="933" alt="image" src="https://github.com/user-attachments/assets/c1f06d8e-b238-4c58-8e6b-8c595c45453a" />
 
 # 毛泽东选集
 
